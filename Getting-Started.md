@@ -24,7 +24,6 @@
 * A small KEY VALUE store that uses cache memory.
 * Redis Server launches before the Application runs with `host:localhost`
 * In the project Redis is used to record clicked on nodes and temporarily store requested changes to the Graph.
-* [Go to my Redis/Jedis Wiki page](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/wiki/Redis "Read my Redis Wiki Page")
 * [Download the Redis/Jedis lib/Jar](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/master/src/jars/jedis-3.2.0.jar?raw=true "Download Redis")
 ***
 ## Java
@@ -32,7 +31,6 @@
 * JDK is the Java Development Kit
 * Java is installed and runs on over 3 Billion devices and is one of the main reasons why the project was developed using this Programming Language
 * You don't need to be a full-on Programmer, Software Engineering or a Hacker to utilize Java, almost certainly there is a version of Java installed on your system already, simply the project requires a specific version/level
-* [Go to my Java Wiki page](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/wiki/Java "Read my Java Wiki Page")
 * [Get Java JDK: Method 1](http://jdk.java.net/java-se-ri/13 "Download Java JDK 13")
 * [Get Java JDK: Method 2](https://openjfx.io/openjfx-docs/#install-java "Follow instructions from Open JavaFX JDK")
 ***
@@ -42,7 +40,6 @@
 * JavaFX is a module/lib that contains Classes used to develop and visualize Objects to the user using fxml.
 #### FXML
 * XML-based user interface markup language created by Oracle Corporation for defining the user interface of a JavaFX application.
-* [Go to my JavaFX Wiki page](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/wiki/JavaFx "Read my Java Wiki Page")
 * [Download my JavaFX 13 lib](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/tree/master/src/jars/javafx-sdk-13.0.1/lib "Download JavaFX")
 * [Open JavaFX](https://openjfx.io/ "Learn about Open JavaFX")
 ***
