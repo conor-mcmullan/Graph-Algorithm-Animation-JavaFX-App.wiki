@@ -12,14 +12,12 @@
 #### Redis (Jedis)
 * Downloading the lite .exe files or the lib can be found in the project itself, you will not need to find the `.exe` downloads, I have done so to stop any problems of finding malicious files on the internet.
 * [Download the Redis/Jedis lib/Jar](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/master/src/jars/jedis-3.2.0.jar "Download Redis")
-
 ***
 ## Notes
 ![Notes](https://n6s6b6w9.stackpathcdn.com/client/w_100,q_lossy,ret_wait/https://lh3.googleusercontent.com/GeOzu79DxYvDYBJoL0jf-u2mHH6VYwqeb8IPoHunxJuuVtD208U0ri5KEc2BYXwbGe89=w100)
 * The project was developed using the Java JDK Version 13.0.1
 * Since Java Version 8, JavaFX and Java Parted ways from a singular dependency. 
 * To set up your IDE or system to run the project you must install/download an appropriate level of the Java JDK (minimum 11) (expected 13) and the JavaFX Libary from official sources below.
-
 ***
 ## Java
 ![Java](https://logoeps.com/wp-content/uploads/2013/03/java-eps-vector-logo-200x200.png)
@@ -29,7 +27,6 @@
 * [Go to my Java Wiki page](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/wiki/Java "Read my Java Wiki Page")
 * [Get Java JDK: Method 1](http://jdk.java.net/java-se-ri/13 "Download Java JDK 13")
 * [Get Java JDK: Method 2](https://openjfx.io/openjfx-docs/#install-java "Follow instructions from Open JavaFX JDK")
-
 ***
 ## JavaFX
 ![Java](https://www.javatpoint.com/javafx/images/javafx-tutorial.png)
@@ -40,7 +37,6 @@
 * [Go to my JavaFX Wiki page](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/wiki/JavaFx "Read my Java Wiki Page")
 * [Download my JavaFX 13 lib](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/tree/master/src/jars/javafx-sdk-13.0.1/lib "Download JavaFX")
 * [Open JavaFX](https://openjfx.io/ "Learn about Open JavaFX")
-
 ***
 ## Intellij IDEA IDE Setup
 ![IntelliJ IDEA](https://s.appbrain.com/static/202003041452037/blob/sdk-logos/intellij_idea.png)
@@ -49,40 +45,32 @@
 * JVM - Java Virtual Machine
 * Rule 1 - Don't be afraid of command-line arguments 
 * During the run of the project from and IDE the command line arguments are short and sweet and you will only need to set them once!
-
 #### After downloading the Java & JavaFX dependencies
 * Below are instructions on how to set up your IDE to run the App as an IntelliJ Project.
-
-##### 1. Nagivate to `File` > `Project Structure` 
+##### 1. Navigate to `File` > `Project Structure` 
 * Opening project structure    
 ![](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/master/src/images/githubImages/2SETJAVAJDK.png)
-
 ##### 2. Underneath the tab `Project Settings` there is an option `Project`
 * Viewing project settings
 * Now that you have downloaded and installed the `Java JDK 13`
 * Set the selected Project SDK to the JDK you have just set up
 * Also the `compiler output directory` can be set, this is where your project builds and `Built Artifacts (JAR)` can be found.    
 ![](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/master/src/images/githubImages/1SETJAVAJDK.png)
-
 ##### 3. Adding `Jedis` & `JavaFX` dependencies to the Project `libraries`
 * Clicking the `+` symbol will open a `File IO System Window` that you will be able to navigate and add the libs to the project from.    
 ![](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/master/src/images/githubImages/3SETJAVAJDK.png)
-
 ##### 4. Added libs
 * When you have added the libs to the project they will appear as displayed in this image, `Click Ok` and `Close the Project Structure Window`.  
 ![](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/master/src/images/githubImages/4SETJAVAJDK.png)
-
 ##### 5. Edit Configurations
 * Towards the top right of your IntelliJ IDEA Window you should see the below image.
 * Click `The Down Arrow`.
 * Click `Edit Configurations`.
 ![](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/master/src/images/githubImages/5SETJAVAJDK.png)
-
 ##### 6. Set JRE
 * JRE - Java Runtime Environment
 * Set the JRE to equal the JDK version that the system picks up or the point to the PATH of the JDK lib you downloaded.
 https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/master/src/images/githubImages/6SETJAVAJDK.png)
-
 ##### 7. Set JavaFX ENV PATH Variable
 * The best option before execution is to take note of where you have stored your JavaFX lib.
 * As mentioned above the lib is stored internally as a fallback as to where you can direct the PATH.
@@ -90,10 +78,9 @@ https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/mast
 * This environment variable is not dependant on the operating system, just set it to where the lib folder can be found.
 * Click `OK`.
 ![](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/master/src/images/githubImages/7SETJAVAJDK.png)
-
 ##### 8. Set VM Options
 * JRE & JavaFX libs have been set.
-* When you click `run` the following arguments are passed to the JVM as command line arguments.
+* When you click `run` the following arguments are passed to the JVM as command-line arguments.
 * The following arguments **should not be altered**.
 * The part containing `${PATH_TO_FX}` is replaced with the ENV Variable value you set in step 7 at run time.
 * Click the expansion button.
@@ -106,7 +93,6 @@ https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/mast
 `
 * When your `VM options` match Click `OK`.
 ![](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/master/src/images/githubImages/8SETJAVAJDK.png)
-
 ***
 ## App Only / JAR Only
 ![](http://www.icons101.com/icons/12/iOS_78_style_icons_for_Java_by_ChilliTrav/128/jar.png)
@@ -115,7 +101,6 @@ https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/mast
 * A package file format typically used to aggregate many Java class files and associated metadata and resources (text, images, etc.) into one file for distribution.
 ### Download the JAR
 * [Download The App](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/raw/master/out/artifacts/csc3002_computer_science_project_pk01_jar/csc3002-computer-science-project-pk01.jar)
-
 ***
 ## Run Script
 * Running the App as a JAR has been made as simple as a One-Time Setup Script.    
@@ -124,7 +109,8 @@ https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/mast
 
 ### Download the Script
 * Opening the file in the browser, `Right-Click` > `Save As`. 
-* [Download The Script](https://raw.githubusercontent.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/master/src/batchfiles/deployScript.bat)
+* [Windows: Download](https://raw.githubusercontent.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/master/src/batchfiles/deployScript.bat)
+* [MacOS & Linux: Download](https://raw.githubusercontent.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/master/src/bashfiles/deployScript.sh)
 ***
 # How to run the JAR
 ## Required Dependencies (Downloads)
@@ -138,16 +124,14 @@ https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/mast
 ![Windows OS](https://enigma-dev.org/docs/wiki/images/thumb/b/ba/Windows.png/200px-Windows.png)
 -------------------------------------------------------------------
 ### Command Prompt:
-	Press: Windows Key
-	Type: cmd
-	Right Click On "Command Prompt".
-	Choose "Run as administrator".
-
+* Press: Windows Key
+* Type: cmd
+* Right, Click On "Command Prompt".
+* Choose "Run as administrator".
 ### Navigation:
-    Move to the location of the "deployScript.bat" file.
-
+* Move to the location of the "deployScript.bat" file.
 ### Launch:
-    Type the name of the file "deployScript.bat" and press enter.
+* Type the name of the file "deployScript.bat" and press enter.
 -------------------------------------------------------------------
 ## Linux & MacOs
 ![Linux](https://d1yjjnpx0p53s8.cloudfront.net/styles/logo-thumbnail/s3/0023/4014/brand.gif?itok=M_d2kGqH)
