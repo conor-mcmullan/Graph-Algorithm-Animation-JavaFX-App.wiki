@@ -11,7 +11,7 @@
 * [Download my JavaFX 13 lib](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/tree/master/src/jars/javafx-sdk-13.0.1/lib "Download JavaFX")
 #### Redis (Jedis)
 * Downloading the lite .exe files or the lib can be found in the project itself, you will not need to find the `.exe` downloads, I have done so to stop any problems of finding malicious files on the internet.
-* [Download the Redis/Jedis lib/Jar](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/master/src/jars/jedis-3.2.0.jar "Download Redis")
+* [Download the Redis/Jedis lib/Jar](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/master/src/jars/jedis-3.2.0.jar?raw=true "Download Redis")
 ***
 ## Notes
 ![Notes](https://n6s6b6w9.stackpathcdn.com/client/w_100,q_lossy,ret_wait/https://lh3.googleusercontent.com/GeOzu79DxYvDYBJoL0jf-u2mHH6VYwqeb8IPoHunxJuuVtD208U0ri5KEc2BYXwbGe89=w100)
@@ -25,9 +25,7 @@
 * Redis Server launches before the Application runs with `host:localhost`
 * In the project Redis is used to record clicked on nodes and temporarily store requested changes to the Graph.
 * [Go to my Redis/Jedis Wiki page](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/wiki/Redis "Read my Redis Wiki Page")
-* [Download My Redis/Jedis JAR lib](http://jdk.java.net/java-se-ri/13 "Download My Redis/Jedis JAR lib")
-* [Download My Redis/Jedis from Source](http://jdk.java.net/java-se-ri/13 "Download Java JDK 13")
-
+* [Download the Redis/Jedis lib/Jar](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/master/src/jars/jedis-3.2.0.jar?raw=true "Download Redis")
 ***
 ## Java
 ![Java](https://logoeps.com/wp-content/uploads/2013/03/java-eps-vector-logo-200x200.png)
