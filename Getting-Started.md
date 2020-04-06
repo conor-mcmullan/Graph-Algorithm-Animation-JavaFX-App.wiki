@@ -44,24 +44,36 @@
 ***
 ## Intellij IDEA IDE Setup
 ![IntelliJ IDEA](https://s.appbrain.com/static/202003041452037/blob/sdk-logos/intellij_idea.png)
+* [Download Jetbrains IntelliJ IDEA ](https://www.jetbrains.com/idea/ "Get IntelliJ IDEA")
 ### IDE - Java JVM Args Setup
 * JVM - Java Virtual Machine
 * Rule 1 - Don't be afraid of command-line arguments 
 * During the run of the project from and IDE the command line arguments are short and sweet and you will only need to set them once!
 
-#### 1. After downloading the Java & JavaFX dependencies
+#### After downloading the Java & JavaFX dependencies
 
+##### 1. 
 ![](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/master/src/images/githubImages/2SETJAVAJDK.png)
 
-
+##### 2. 
 ![](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/master/src/images/githubImages/1SETJAVAJDK.png)
 
-
+##### 3. 
 ![](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/master/src/images/githubImages/3SETJAVAJDK.png)
+
+##### 4. 
 ![](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/master/src/images/githubImages/4SETJAVAJDK.png)
+
+##### 5. 
 ![](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/master/src/images/githubImages/5SETJAVAJDK.png)
+
+##### 6. 
 ![](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/master/src/images/githubImages/6SETJAVAJDK.png)
+
+##### 7. 
 ![](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/master/src/images/githubImages/7SETJAVAJDK.png)
+
+##### 8. 
 ![](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/master/src/images/githubImages/8SETJAVAJDK.png)
 
 
