@@ -51,17 +51,25 @@
 * During the run of the project from and IDE the command line arguments are short and sweet and you will only need to set them once!
 
 #### After downloading the Java & JavaFX dependencies
+* Below are instructions on how to set up your IDE to run the App as an IntelliJ Project.
 
-##### 1. 
+##### 1. Nagivate to `File` > `Project Structure` 
+* Opening project structure
 ![](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/master/src/images/githubImages/2SETJAVAJDK.png)
 
-##### 2. 
+##### 2. Underneath the tab `Project Settings` there is an option `Project`
+* Viewing project settings
+* Now that you have downloaded and installed the `Java JDK 13`
+* Set the selected Project SDK to the JDK you have just set up
+* Also the `compiler output directory` can be set, this is where your project builds and `Built Artifacts (JAR)` can be found.
 ![](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/master/src/images/githubImages/1SETJAVAJDK.png)
 
-##### 3. 
+##### 3. Adding `Jedis` & `JavaFX` dependencies to the Project `libraries`
+* Clicking the `+` symbol will open a `File IO System Window` that you will be able to navigate and add the libs to the project from.
 ![](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/master/src/images/githubImages/3SETJAVAJDK.png)
 
-##### 4. 
+##### 4. Added libs
+* When you have added the libs to the project they will appear as displayed in this image.
 ![](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/master/src/images/githubImages/4SETJAVAJDK.png)
 
 ##### 5. 
