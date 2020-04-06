@@ -19,8 +19,8 @@
 * The project was developed using the Java JDK Version 13.0.1
 * Since Java Version 8, JavaFX and Java Parted ways from a singular dependency. 
 * To set up your IDE or system to run the project you must install/download an appropriate level of the Java JDK (minimum 11) (expected 13) and the JavaFX Libary from official sources below.
-***
 
+***
 ## Java
 ![Java](https://logoeps.com/wp-content/uploads/2013/03/java-eps-vector-logo-200x200.png)
 * JDK is the Java Development Kit
@@ -107,10 +107,10 @@ https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/mast
 * When your `VM options` match Click `OK`.
 ![](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/master/src/images/githubImages/8SETJAVAJDK.png)
 
+***
+## App Only / JAR Only
 
-
-
-
+<img src="https://b1.pngbarn.com/png/316/669/ios-7-8-style-icons-for-java-jar-png-clip-art.png" width="200" height="200" style="background-color:rgb(0, 0, 0);" />
 
 
 ***
@@ -121,5 +121,4 @@ https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/mast
 ## Common Problems 
 
 
-***
- 
+*** 
