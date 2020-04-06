@@ -121,17 +121,20 @@ https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/mast
 * Running the App as a JAR has been made as simple as a One-Time Setup Script.    
 <img src="http://www.free-icons-download.net/images/bat-file-icon-71549.png" width=200, height=200/> 
 <img src="https://d2.alternativeto.net/dist/icons/bash_117566.png?width=200&height=200&mode=crop&upscale=false" width=200, height=200/>    
+
 ### Download the Script
 * [Download The Script](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/master/src/batchfiles/deployScript.bat)
 ***
 # How to run the JAR
-## Required Dependencies 
+## Required Dependencies (Downloads)
 * JavaFX 13.0.1 > 
 * Java JDK 13.0.0 >
+* Jedis Lib
 * JAR 
 * Start Script 
 -------------------------------------------------------------------
 ## Windows
+![Windows OS](https://enigma-dev.org/docs/wiki/images/thumb/b/ba/Windows.png/200px-Windows.png)
 -------------------------------------------------------------------
 ### Command Prompt:
 	Press: Windows Key
@@ -146,6 +149,8 @@ https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/mast
     Type the name of the file "deployScript.bat" and press enter.
 -------------------------------------------------------------------
 ## Linux & MacOs
+![Linux](https://d1yjjnpx0p53s8.cloudfront.net/styles/logo-thumbnail/s3/0023/4014/brand.gif?itok=M_d2kGqH)
+![MacOs](https://logodix.com/logo/70754.png)
 
 -------------------------------------------------------------------
 
