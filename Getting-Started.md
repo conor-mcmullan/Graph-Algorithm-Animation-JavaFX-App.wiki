@@ -123,7 +123,8 @@ https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/mast
 <img src="https://d2.alternativeto.net/dist/icons/bash_117566.png?width=200&height=200&mode=crop&upscale=false" width=200, height=200/>    
 
 ### Download the Script
-* [Download The Script](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/master/src/batchfiles/deployScript.bat)
+* Opening the file in the browser, `Right-Click` > `Save As`. 
+* [Download The Script](https://raw.githubusercontent.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/master/src/batchfiles/deployScript.bat)
 ***
 # How to run the JAR
 ## Required Dependencies (Downloads)
