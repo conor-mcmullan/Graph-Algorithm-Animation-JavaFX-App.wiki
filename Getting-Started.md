@@ -78,18 +78,38 @@
 * Click `Edit Configurations`.
 ![](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/master/src/images/githubImages/5SETJAVAJDK.png)
 
-##### 6. 
-![](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/master/src/images/githubImages/6SETJAVAJDK.png)
+##### 6. Set JRE
+* JRE - Java Runtime Environment
+* Set the JRE to equal the JDK version that the system picks up or the point to the PATH of the JDK lib you downloaded.
+https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/master/src/images/githubImages/6SETJAVAJDK.png)
 
-##### 7. 
+##### 7. Set JavaFX ENV PATH Variable
+* The best option before execution is to take note of where you have stored your JavaFX lib.
+* As mentioned above the lib is stored internally as a fallback as to where you can direct the PATH.
+* However, set and environment variable by clicking the `+` button and entering the Key and Value.
+* This environment variable is not dependant on the operating system, just set it to where the lib folder can be found.
+* Click `OK`.
 ![](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/master/src/images/githubImages/7SETJAVAJDK.png)
 
-##### 8. 
+##### 8. Set VM Options
+* JRE & JavaFX libs have been set.
+* When you click `run` the following arguments are passed to the JVM as command line arguments.
+* The following arguments **should not be altered**.
+* The part containing `${PATH_TO_FX}` is replaced with the ENV Variable value you set in step 7 at run time.
+* Click the expansion button.
+* Copy & Paste in the following to match the picture below.
+`    
+--module-path ${PATH_TO_FX}    
+--add-modules javafx.controls,JavaFX.fxml,JavaFX.graphics    
+--add-reads javafx.graphics=ALL-UNNAMED    
+--add-opens javafx.graphics/com.sun.javafx.perf=ALL-UNNAMED
+`
+* When your `VM options` match Click `OK`.
 ![](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/master/src/images/githubImages/8SETJAVAJDK.png)
 
 
 
-`--module-path ${PATH_TO_FX} --add-modules javafx.controls,JavaFX.fxml,JavaFX.graphics --add-reads javafx.graphics=ALL-UNNAMED --add-opens javafx.graphics/com.sun.javafx.perf=ALL-UNNAMED`
+
 
 
 
