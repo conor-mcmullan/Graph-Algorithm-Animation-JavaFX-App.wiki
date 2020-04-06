@@ -8,13 +8,13 @@ The official project name is:    `PK01: Animation of Graph Algorithms`
 The aim of this project was to provide a tool that could help visualize the animations of classic graph algorithms to act as a teaching aid for module `CSC4003: Algorithms: Analysis and Applications`.
 ***
 ## Dependencies
-* **Before** checking out the repo or downloading the JAR file I would advise reviewing all notes and instructions provided.    
+* **Before** checking out the repo or downloading the JAR file I would advise reviewing all notes and instructions provided.
+* [Dependencies Page](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/wiki/Dependencies "Read the dependencies")
 ***
-[https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/wiki/Dependancies](Read the dependencies)
-***
-
 ## Main
+* Image displaying the Main/Home Menu Scene in the project.
 ![](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/master/src/images/home.png)
 
 ## Draw
+* Image displaying the Draw Scene in the project, where all the logic and Visualizing occurs.
 ![](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/master/src/images/draw.png)
