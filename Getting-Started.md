@@ -120,6 +120,9 @@ https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/mast
 * JAR 
 * Start Script 
 -------------------------------------------------------------------
+## Step 1: Edit the file 
+* Open the `deployScript.bat` and set the PATHs to your downloaded libs & JAR as the file instructs
+-------------------------------------------------------------------
 ## Windows
 ![Windows OS](https://enigma-dev.org/docs/wiki/images/thumb/b/ba/Windows.png/200px-Windows.png)
 -------------------------------------------------------------------
@@ -136,13 +139,19 @@ https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/mast
 ## Linux & MacOs
 ![Linux](https://d1yjjnpx0p53s8.cloudfront.net/styles/logo-thumbnail/s3/0023/4014/brand.gif?itok=M_d2kGqH)
 ![MacOs](https://logodix.com/logo/70754.png)
+-------------------------------------------------------------------
+### Terminal:
+* Open a new terminal window
+
+
 
 -------------------------------------------------------------------
-
-***
-## Recommendations
-
 ***
 ## Common Problems 
+### Command Permissions
+#### MacOS & Linux  
+* You may wish to run as root if you face permission errors, prefixing commands using `sudo [command]`, alternatively you change to `root` level using `sudo su`, using `root` level may prompt you for your admin/user password.
+#### Windows Permissions
+* Setting Environment variables using `setx -m [key] [value]`, the `-m` or `/M` will possibly cause problems as the script requires a higher level of permissions, although the script may be ran using Administrator it will not work, you must launch the `CMD: Command Prompt` or `PS: Powershell` using `Run as Admin` to elevate permissions.
 
 *** 
