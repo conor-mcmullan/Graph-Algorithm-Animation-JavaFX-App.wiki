@@ -19,6 +19,16 @@
 * Since Java Version 8, JavaFX and Java Parted ways from a singular dependency. 
 * To set up your IDE or system to run the project you must install/download an appropriate level of the Java JDK (minimum 11) (expected 13) and the JavaFX Libary from official sources below.
 ***
+## Redis (Jedis)
+![Redis](https://static.javatpoint.com/redis/images/redis-tutorial.png)
+* A small KEY VALUE store that uses cache memory.
+* Redis Server launches before the Application runs with `host:localhost`
+* In the project Redis is used to record clicked on nodes and temporarily store requested changes to the Graph.
+* [Go to my Redis/Jedis Wiki page](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/wiki/Redis "Read my Redis Wiki Page")
+* [Download My Redis/Jedis JAR lib](http://jdk.java.net/java-se-ri/13 "Download My Redis/Jedis JAR lib")
+* [Download My Redis/Jedis from Source](http://jdk.java.net/java-se-ri/13 "Download Java JDK 13")
+
+***
 ## Java
 ![Java](https://logoeps.com/wp-content/uploads/2013/03/java-eps-vector-logo-200x200.png)
 * JDK is the Java Development Kit
