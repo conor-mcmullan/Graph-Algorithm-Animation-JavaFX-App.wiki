@@ -150,7 +150,6 @@ https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/mast
 * Command to type: `./deployScript.sh`
 * Press enter to execute.
 -------------------------------------------------------------------
-***
 ## Common Problems 
 ### Command Permissions
 #### MacOS & Linux  
