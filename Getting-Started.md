@@ -93,12 +93,12 @@ https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/mast
 * The part containing `${PATH_TO_FX}` is replaced with the ENV Variable value you set in step 7 at run time.
 * Click the expansion button.
 * Copy & Paste in the following to match the picture below.
-`    
+```bash    
 --module-path ${PATH_TO_FX}    
 --add-modules javafx.controls,JavaFX.fxml,JavaFX.graphics    
 --add-reads javafx.graphics=ALL-UNNAMED    
 --add-opens javafx.graphics/com.sun.javafx.perf=ALL-UNNAMED
-`
+```
 * When your `VM options` match Click `OK`.
 ![](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/master/src/images/githubImages/8SETJAVAJDK.png)
 ***
