@@ -1,4 +1,8 @@
 # Graph Algorithm Animation JavaFX App
+![Java](https://logoeps.com/wp-content/uploads/2013/03/java-eps-vector-logo-200x200.png)
+![Java](https://www.javatpoint.com/javafx/images/javafx-tutorial.png)
+![Java](https://static.javatpoint.com/redis/images/redis-tutorial.png)
+
 ## Description
 The App was created as part of my Final Year Project in my `BEng Computer Science` Degree at `Queens University Belfast` for the following module, `CSC3002 Computer Science Project`.
 
