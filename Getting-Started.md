@@ -12,6 +12,7 @@
 #### Redis (Jedis)
 * Downloading the lite .exe files or the lib can be found in the project itself, you will not need to find the `.exe` downloads, I have done so to stop any problems of finding malicious files on the internet.
 * [Download the Redis/Jedis lib/Jar](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/master/src/jars/jedis-3.2.0.jar "Download Redis")
+
 ***
 ## Notes
 ![Notes](https://n6s6b6w9.stackpathcdn.com/client/w_100,q_lossy,ret_wait/https://lh3.googleusercontent.com/GeOzu79DxYvDYBJoL0jf-u2mHH6VYwqeb8IPoHunxJuuVtD208U0ri5KEc2BYXwbGe89=w100)
@@ -21,29 +22,53 @@
 ***
 
 ## Java
-![Java](https://memorynotfound.com/wp-content/uploads/java-logo1-100x100.png)
+![Java](https://logoeps.com/wp-content/uploads/2013/03/java-eps-vector-logo-200x200.png)
 * JDK is the Java Development Kit
 * Java is installed and runs on over 3 Billion devices and is one of the main reasons why the project was developed using this Programming Language
 * You don't need to be a full-on Programmer, Software Engineering or a Hacker to utilize Java, almost certainly there is a version of Java installed on your system already, simply the project requires a specific version/level
 * [Go to my Java Wiki page](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/wiki/Java "Read my Java Wiki Page")
-* [Get Java JDK](http://jdk.java.net/java-se-ri/13 "Download Java JDK 13")
+* [Get Java JDK: Method 1](http://jdk.java.net/java-se-ri/13 "Download Java JDK 13")
+* [Get Java JDK: Method 2](https://openjfx.io/openjfx-docs/#install-java "Follow instructions from Open JavaFX JDK")
+
 ***
-## IDE - Java JVM Args Setup
+## JavaFX
+![Java](https://www.javatpoint.com/javafx/images/javafx-tutorial.png)
+* JavaFX was turned into an external dependency when Java 8 Rolled out and must be included separately.
+* JavaFX is a module/lib that contains Classes used to develop and visualize Objects to the user using fxml.
+#### FXML
+* XML-based user interface markup language created by Oracle Corporation for defining the user interface of a JavaFX application.
+* [Go to my JavaFX Wiki page](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/wiki/JavaFx "Read my Java Wiki Page")
+* [Download my JavaFX 13 lib](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/tree/master/src/jars/javafx-sdk-13.0.1/lib "Download JavaFX")
+* [Open JavaFX](https://openjfx.io/ "Learn about Open JavaFX")
+
+***
+## Intellij IDEA IDE Setup
+![IntelliJ IDEA](https://s.appbrain.com/static/202003041452037/blob/sdk-logos/intellij_idea.png)
+### IDE - Java JVM Args Setup
 * JVM - Java Virtual Machine
 * Rule 1 - Don't be afraid of command-line arguments 
 * During the run of the project from and IDE the command line arguments are short and sweet and you will only need to set them once!
 
-### Intellij IDEA IDE Setup
-![IntelliJ IDEA](https://s.appbrain.com/static/202003041452037/blob/sdk-logos/intellij_idea.png)
-
 #### 1. After downloading the Java & JavaFX dependencies
+
+![](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/master/src/images/githubImages/2SETJAVAJDK.png)
+
+
+![](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/master/src/images/githubImages/1SETJAVAJDK.png)
+
+
+![](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/master/src/images/githubImages/3SETJAVAJDK.png)
+![](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/master/src/images/githubImages/4SETJAVAJDK.png)
+![](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/master/src/images/githubImages/5SETJAVAJDK.png)
+![](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/master/src/images/githubImages/6SETJAVAJDK.png)
+![](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/master/src/images/githubImages/7SETJAVAJDK.png)
+![](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/master/src/images/githubImages/8SETJAVAJDK.png)
+
+
+
 `--module-path ${PATH_TO_FX} --add-modules javafx.controls,JavaFX.fxml,JavaFX.graphics --add-reads javafx.graphics=ALL-UNNAMED --add-opens javafx.graphics/com.sun.javafx.perf=ALL-UNNAMED`
 
 
-
-
-***
-## JavaFX
 
 ***
 ## Recommendations
