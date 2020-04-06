@@ -54,25 +54,28 @@
 * Below are instructions on how to set up your IDE to run the App as an IntelliJ Project.
 
 ##### 1. Nagivate to `File` > `Project Structure` 
-* Opening project structure
+* Opening project structure    
 ![](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/master/src/images/githubImages/2SETJAVAJDK.png)
 
 ##### 2. Underneath the tab `Project Settings` there is an option `Project`
 * Viewing project settings
 * Now that you have downloaded and installed the `Java JDK 13`
 * Set the selected Project SDK to the JDK you have just set up
-* Also the `compiler output directory` can be set, this is where your project builds and `Built Artifacts (JAR)` can be found.
+* Also the `compiler output directory` can be set, this is where your project builds and `Built Artifacts (JAR)` can be found.    
 ![](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/master/src/images/githubImages/1SETJAVAJDK.png)
 
 ##### 3. Adding `Jedis` & `JavaFX` dependencies to the Project `libraries`
-* Clicking the `+` symbol will open a `File IO System Window` that you will be able to navigate and add the libs to the project from.
+* Clicking the `+` symbol will open a `File IO System Window` that you will be able to navigate and add the libs to the project from.    
 ![](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/master/src/images/githubImages/3SETJAVAJDK.png)
 
 ##### 4. Added libs
-* When you have added the libs to the project they will appear as displayed in this image.
+* When you have added the libs to the project they will appear as displayed in this image, `Click Ok` and `Close the Project Structure Window`.  
 ![](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/master/src/images/githubImages/4SETJAVAJDK.png)
 
-##### 5. 
+##### 5. Edit Configurations
+* Towards the top right of your IntelliJ IDEA Window you should see the below image.
+* Click `The Down Arrow`.
+* Click `Edit Configurations`.
 ![](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/master/src/images/githubImages/5SETJAVAJDK.png)
 
 ##### 6. 
