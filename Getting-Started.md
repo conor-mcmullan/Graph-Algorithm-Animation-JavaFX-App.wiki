@@ -120,8 +120,9 @@ https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/mast
 * JAR 
 * Start Script 
 -------------------------------------------------------------------
-## Step 1: Edit the file 
-* Open the `deployScript.bat` and set the PATHs to your downloaded libs & JAR as the file instructs
+# Step 1: Edit the file 
+* Open your downloaded `deployScript`
+* Following the comments instructions to set all the required environment variables to the PATHs of your downloaded libs and the JAR
 -------------------------------------------------------------------
 ## Windows
 ![Windows OS](https://enigma-dev.org/docs/wiki/images/thumb/b/ba/Windows.png/200px-Windows.png)
@@ -134,7 +135,8 @@ https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/mast
 ### Navigation:
 * Move to the location of the "deployScript.bat" file.
 ### Launch:
-* Type the name of the file "deployScript.bat" and press enter.
+* Command to type: `deployScript.bat`
+* Press enter to execute.
 -------------------------------------------------------------------
 ## Linux & MacOs
 ![Linux](https://d1yjjnpx0p53s8.cloudfront.net/styles/logo-thumbnail/s3/0023/4014/brand.gif?itok=M_d2kGqH)
@@ -142,9 +144,11 @@ https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/mast
 -------------------------------------------------------------------
 ### Terminal:
 * Open a new terminal window
-
-
-
+### Navigation:
+* Move to the location of the "deployScript.sh" file.
+### Launch:
+* Command to type: `./deployScript.sh`
+* Press enter to execute.
 -------------------------------------------------------------------
 ***
 ## Common Problems 
@@ -153,5 +157,4 @@ https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/mast
 * You may wish to run as root if you face permission errors, prefixing commands using `sudo [command]`, alternatively you change to `root` level using `sudo su`, using `root` level may prompt you for your admin/user password.
 #### Windows Permissions
 * Setting Environment variables using `setx -m [key] [value]`, the `-m` or `/M` will possibly cause problems as the script requires a higher level of permissions, although the script may be ran using Administrator it will not work, you must launch the `CMD: Command Prompt` or `PS: Powershell` using `Run as Admin` to elevate permissions.
-
 *** 
