@@ -109,16 +109,50 @@ https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/mast
 
 ***
 ## App Only / JAR Only
+![](http://www.icons101.com/icons/12/iOS_78_style_icons_for_Java_by_ChilliTrav/128/jar.png)
+### What is a JAR?
+* JAR -Java ARchive 
+* A package file format typically used to aggregate many Java class files and associated metadata and resources (text, images, etc.) into one file for distribution.
+### Download the JAR
+* [Download The App](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/raw/master/out/artifacts/csc3002_computer_science_project_pk01_jar/csc3002-computer-science-project-pk01.jar)
 
-<img src="https://b1.pngbarn.com/png/316/669/ios-7-8-style-icons-for-java-jar-png-clip-art.png" width="200" height="200" style="background-color:rgb(0, 0, 0);" />
+***
+## Run Script
+* Running the App as a JAR has been made as simple as a One-Time Setup Script.    
+<img src="http://www.free-icons-download.net/images/bat-file-icon-71549.png" width=200, height=200/> 
+<img src="https://d2.alternativeto.net/dist/icons/bash_117566.png?width=200&height=200&mode=crop&upscale=false" width=200, height=200/>    
+### Download the Script
+* [Download The Script](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/master/src/batchfiles/deployScript.bat)
+***
+# How to run the JAR
+## Required Dependencies 
+* JavaFX 13.0.1 > 
+* Java JDK 13.0.0 >
+* JAR 
+* Start Script 
+-------------------------------------------------------------------
+## Windows
+-------------------------------------------------------------------
+### Command Prompt:
+	Press: Windows Key
+	Type: cmd
+	Right Click On "Command Prompt".
+	Choose "Run as administrator".
 
+### Navigation:
+    Move to the location of the "deployScript.bat" file.
+
+### Launch:
+    Type the name of the file "deployScript.bat" and press enter.
+-------------------------------------------------------------------
+## Linux & MacOs
+
+-------------------------------------------------------------------
 
 ***
 ## Recommendations
 
-
 ***
 ## Common Problems 
-
 
 *** 
