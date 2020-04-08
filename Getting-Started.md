@@ -135,13 +135,13 @@ https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/mast
 ### Way 1 (Automated):
 ## Create a Shortcut with elevated privilledges
 * Create a Shortcut to the original `deployScript.bat`    
-![step1](https://gitlab2.eeecs.qub.ac.uk/40154229/csc3002-computer-science-project-pk01/raw/master/src/images/shortcut/step1.png)
+![](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/master/src/images/step1.png)
 * `Right-Click` on the shortcut    
-![step2](https://gitlab2.eeecs.qub.ac.uk/40154229/csc3002-computer-science-project-pk01/raw/master/src/images/shortcut/step2.png)
+![](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/master/src/images/step2.png)
 * `Properties` > `Shortcut` > `Advanced..`    
-![step3](https://gitlab2.eeecs.qub.ac.uk/40154229/csc3002-computer-science-project-pk01/raw/master/src/images/shortcut/step3.png)
+![](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/master/src/images/step3.png)
 * Enable `Run as Administrator`    
-![step4](https://gitlab2.eeecs.qub.ac.uk/40154229/csc3002-computer-science-project-pk01/raw/master/src/images/shortcut/step4.png)
+![](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/master/src/images/step4.png)
 -------------------------------------------------------------------
 ### Way 2 (Manual):
 #### Command Prompt:
