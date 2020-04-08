@@ -132,14 +132,26 @@ https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/mast
 ## Windows
 ![Windows OS](https://enigma-dev.org/docs/wiki/images/thumb/b/ba/Windows.png/200px-Windows.png)
 -------------------------------------------------------------------
-### Command Prompt:
+### Way 1 (Automated):
+## Create a Shortcut with elevated privilledges
+* Create a Shortcut to the original `deployScript.bat`    
+![step1](https://gitlab2.eeecs.qub.ac.uk/40154229/csc3002-computer-science-project-pk01/raw/master/src/images/shortcut/step1.png)
+* `Right-Click` on the shortcut    
+![step2](https://gitlab2.eeecs.qub.ac.uk/40154229/csc3002-computer-science-project-pk01/raw/master/src/images/shortcut/step2.png)
+* `Properties` > `Shortcut` > `Advanced..`    
+![step3](https://gitlab2.eeecs.qub.ac.uk/40154229/csc3002-computer-science-project-pk01/raw/master/src/images/shortcut/step3.png)
+* Enable `Run as Administrator`    
+![step4](https://gitlab2.eeecs.qub.ac.uk/40154229/csc3002-computer-science-project-pk01/raw/master/src/images/shortcut/step4.png)
+-------------------------------------------------------------------
+### Way 2 (Manual):
+#### Command Prompt:
 * Press: Windows Key
 * Type: cmd
 * Right, Click On "Command Prompt".
 * Choose "Run as administrator".
-### Navigation:
+#### Navigation:
 * Move to the location of the "deployScript.bat" file.
-### Launch:
+#### Launch:
 * Command to type: `deployScript.bat`
 * Press enter to execute.
 -------------------------------------------------------------------
