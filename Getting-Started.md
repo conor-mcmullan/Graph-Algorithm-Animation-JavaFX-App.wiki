@@ -139,9 +139,9 @@ https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/mast
 * `Right-Click` on the shortcut    
 ![](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/master/src/images/step2.png)
 * `Properties` > `Shortcut` > `Advanced..`    
-![](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/master/src/images/step3.png)
+![](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/master/src/images/step3.PNG)
 * Enable `Run as Administrator`    
-![](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/master/src/images/step4.png)
+![](https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/master/src/images/step4.PNG)
 -------------------------------------------------------------------
 ### Way 2 (Manual):
 #### Command Prompt:
