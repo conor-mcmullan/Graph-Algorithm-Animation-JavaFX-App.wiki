@@ -164,7 +164,7 @@ https://github.com/conor-mcmullan/Graph-Algorithm-Animation-JavaFX-App/blob/mast
 ### Navigation:
 * Move to the location of the "deployScript.sh" file.
 ### Launch:
-* Command to type: `./deployScript.sh`
+* Command to type: `./deployScript.sh` or `sh deployScript.sh`
 * Press enter to execute.
 -------------------------------------------------------------------
 ## Common Problems 
